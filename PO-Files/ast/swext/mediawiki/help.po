@@ -2,13 +2,14 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
-"Report-Msgid-Bugs-To: http://qa.openoffice.org/issues/enter_bug.cgi?comment=&"
-"component=l10n&form_name=enter_issue&short_desc=Localization+issue+in+file%3A"
-"+swext%2Fmediawiki%2Fhelp.oo&subcomponent=ui\n"
-"POT-Creation-Date: 2022-09-06 19:49+0000\n"
+"Report-Msgid-Bugs-To: http://qa.openoffice.org/issues/enter_bug.cgi?subcompon"
+"ent=ui&comment=&short_desc=Localization+issue+in+file%3A+swext%2Fmediawiki%2F"
+"help.oo&component=l10n&form_name=enter_issue\n"
+"POT-Creation-Date: 2026-12-09 16:02-0400\n"
 "PO-Revision-Date: 2019-08-21 17:45+0000\n"
 "Last-Translator: Matthias Seidel <mseidel@apache.org>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: ast\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -16,20 +17,333 @@ msgstr ""
 "X-Generator: Translate Toolkit 2.2.5\n"
 "X-Merge-On: location\n"
 
+#: wiki.xhp#tit.help.text
+msgctxt "wiki.xhp#tit.help.text"
+msgid "@WIKIEXTENSIONPRODUCTNAME@"
+msgstr "@WIKIEXTENSIONPRODUCTNAME@"
+
+#: wiki.xhp#bm_id3154408.help.text
+msgid ""
+"<bookmark_value>Wiki;@WIKIEXTENSIONPRODUCTNAME@</bookmark_value><bookmark_val"
+"ue>@WIKIEXTENSIONPRODUCTNAME@</bookmark_value><bookmark_value>extensions;Medi"
+"aWiki</bookmark_value>"
+msgstr ""
+"<bookmark_value>Wiki;@WIKIEXTENSIONPRODUCTNAME@</bookmark_value><bookmark_val"
+"ue>@WIKIEXTENSIONPRODUCTNAME@</bookmark_value><bookmark_value>estensiones;Med"
+"iaWiki</bookmark_value>"
+
+#: wiki.xhp#hd_id5993530.help.text
+msgctxt "wiki.xhp#hd_id5993530.help.text"
+msgid "@WIKIEXTENSIONPRODUCTNAME@"
+msgstr "@WIKIEXTENSIONPRODUCTNAME@"
+
+#: wiki.xhp#par_id9647511.help.text
+msgid ""
+"<ahelp hid=\".\">By using the @WIKIEXTENSIONPRODUCTNAME@ you can upload your "
+"current Writer text document to a MediaWiki server. After uploading, all "
+"Wiki users can read your document on the Wiki.</ahelp>"
+msgstr ""
+"<ahelp hid=\".\">Col usu de @WIKIEXTENSIONPRODUCTNAME@ puedes xubir el to "
+"documentu de testu corriente de Writer a un sirvidor de MediaWiki. Dempués "
+"de xubilu, tolos usuarios del Wiki pueden lleer el documentu nel "
+"Wiki.</ahelp>"
+
+#: wiki.xhp#par_id6468703.help.text
+msgid ""
+"<ahelp hid=\".\">Choose <item type=\"menuitem\">File - Send - To "
+"MediaWiki</item> to upload the current Writer document to a MediaWiki "
+"server.</ahelp>"
+msgstr ""
+"<ahelp hid=\".\">Escueyi <item type=\"menuitem\">Documentu - Unviar - a "
+"Mediawiki</item> pa xubir el documentu actual de Writer al sirvidor de "
+"MediaWiki.</ahelp>"
+
+#: wiki.xhp#hd_id4554582.help.text
+msgid "System Requirements"
+msgstr "Requerimientos del sistema"
+
+#: wiki.xhp#par_id2597430.help.text
+msgid "OpenOffice.org 3.x"
+msgstr "StarOffice/StarSuite 9"
+
+#: wiki.xhp#par_id8430738.help.text
+msgid "Apache OpenOffice 4.x"
+msgstr "OpenOffice.org 3.0"
+
+#: wiki.xhp#par_id9340495.help.text
+msgid "Java Runtime Environment 1.6"
+msgstr "Java Runtime Environment 1.4"
+
+#: wiki.xhp#par_id7387615.help.text
+msgid ""
+"A Wiki account on a supported <link href=\"https://www.mediawiki.org/wiki/"
+"MediaWiki\">MediaWiki</link> server"
+msgstr ""
+"Una cuenta de Wiki nun sirvidor de sofitu <link href=\""
+"http://www.mediawiki.org/wiki/MediaWiki\">MediaWiki</link>"
+
+#: wiki.xhp#hd_id8047120.help.text
+msgid "Installing @WIKIEXTENSIONPRODUCTNAME@"
+msgstr "Instalando @WIKIEXTENSIONPRODUCTNAME@"
+
+#: wiki.xhp#par_id4277169.help.text
+msgid ""
+"Before you install the @WIKIEXTENSIONPRODUCTNAME@, ensure that %PRODUCTNAME "
+"uses a Java Runtime Environment (JRE). To check the status of the JRE, "
+"choose <item type=\"menuitem\">Tools - Options - %PRODUCTNAME - Java</item>. "
+"Ensure that \"Use a Java runtime environment\" is marked and that a Java "
+"runtime folder is selected in the big listbox. If no JRE was activated, then "
+"activate a JRE 1.6 or later and restart %PRODUCTNAME."
+msgstr ""
+"Enantes d'instalar el @WIKIEXTENSIONPRODUCTNAME@, asegúrate que %PRODUCTNAME "
+"usa Java Runtime Environment (JRE). Pa verificar l'estáu del JRE, escueyi <"
+"item type=\"menuitem\">Ferramientes - Opciones - %PRODUCTNAME - Java</item>. "
+"Asegúrate de que \"Usar un entornu de Java\" ta marcáu y qu'un direutoriu "
+"del executable Java ta seleicionáu nel cuadru de llista grande. Si dengún "
+"JRE taba activáu, entós activa el JRE 1.4 o más recien y reanicia "
+"%PRODUCTNAME."
+
+#: wiki.xhp#hd_id567339.help.text
+msgid "To Install the @WIKIEXTENSIONPRODUCTNAME@"
+msgstr "Pa instalar la estensión @WIKIEXTENSIONPRODUCTNAME@"
+
+#: wiki.xhp#par_id1732230.help.text
+msgctxt "wiki.xhp#par_id1732230.help.text"
+msgid ""
+"In a Writer window, choose <item type=\"menuitem\">Tools - Extension "
+"Manager</item>."
+msgstr ""
+"Nuna ventana de Writer, escueyi, <item type=\"menuitem\">Ferramientes - "
+"Xestor d'Estensiones</item>."
+
+#: wiki.xhp#par_id4338511.help.text
+msgid "In the Extension Manager dialog, click Add."
+msgstr "Calca Amestar, nel diálogu del Alministrador d'estensiones."
+
+#: wiki.xhp#par_id5882442.help.text
+msgid ""
+"Locate the @WIKIEXTENSIONFILENAME@.oxt file, click Open, and then click "
+"Close. "
+msgstr ""
+"Allugar el ficheru @WIKIEXTENSIONFILENAME@.oxt, calca n'Abrir, y darréu "
+"calca en Zarrar. "
+
+#: wiki.xhp#par_id4008911.help.text
+msgid "Close %PRODUCTNAME, and close also the Quickstarter if enabled."
+msgstr ""
+"Zarrar %PRODUCTNAME, y tamién zarrar el Llanzador rápidu si ta activáu ."
+
+#: wiki.xhp#par_id265511.help.text
+msgid ""
+"Restart the software, open a text document, then choose <item type=\""
+"menuitem\">Tools - Options - Internet - MediaWiki</item> to enter your Wiki "
+"settings. See \"To Connect To a Wiki\" below."
+msgstr ""
+"Rearranca'l software, abri un documento de testu, entós escueyi <item type=\""
+"menuitem\">Ferramientes - Opciones - Internet - MediaWiki</item> pa "
+"introducir la configuración del Wiki. Ver abaxo, \"Coneutar al Wiki\"."
+
+#: wiki.xhp#hd_id3569444.help.text
+msgid "To Remove the @WIKIEXTENSIONPRODUCTNAME@"
+msgstr "Pa desaniciar la estensión @WIKIEXTENSIONPRODUCTNAME@"
+
+#: wiki.xhp#par_id2655110.help.text
+msgctxt "wiki.xhp#par_id2655110.help.text"
+msgid ""
+"In a Writer window, choose <item type=\"menuitem\">Tools - Extension "
+"Manager</item>."
+msgstr ""
+"Nuna ventana de Writer, escueyi <item type=\"menuitem\">Ferramientes - "
+"Alministrador d'estensiones</item>."
+
+#: wiki.xhp#par_id9504379.help.text
+msgid "Click the plus sign (+) in front of My Extensions."
+msgstr "Calca nel simbolu de más (+) delantre de Les Mios Estensiones."
+
+#: wiki.xhp#par_id8431348.help.text
+msgid "Select the extension, click Remove, and then click Close."
+msgstr "Esbillar la estensión, calca en Desaniciar, y darréu calca en Zarrar."
+
+#: wiki.xhp#hd_id5316019.help.text
+msgid "To Connect to a Wiki"
+msgstr "Pa coneutar al Wiki"
+
+#: wiki.xhp#par_id2381969.help.text
+msgid ""
+"Note: You can store your user name and password for all respective dialogs "
+"inside %PRODUCTNAME. The password will be stored in a secure way, where "
+"access is maintained by a master password. To enable the master password, "
+"choose <item type=\"menuitem\">Tools - Options - %PRODUCTNAME - "
+"Security</item>."
+msgstr ""
+"Nota: Pues guardar el to nome d'usuariu y contraseña pa los respeutivos "
+"diálogos dientro de %PRODUCTNAME. La contraseña almacenaráse d'una manera "
+"segura, donde l'accesu caltendráse con una contraseña maestra. P'activar la "
+"contraseña maestra, escueyi <item type=\"menuitem\">Ferramientes - Opciones -"
+" %PRODUCTNAME - Seguridá</item>."
+
+#: wiki.xhp#par_id3751640.help.text
+msgid ""
+"Note: If you connect to the web using a proxy server, enter the proxy "
+"information to <item type=\"menuitem\">Tools - Options - Internet - "
+"Proxy</item>, and restart the software."
+msgstr ""
+"Nota: Si te conectes a la páxina web usando un sirvidor proxy, ingresa la "
+"información del proxy a <item type=\"menuitem\">Ferramientes - Opciones - "
+"Internet - Proxy</item>, y reanicia'l software."
+
+#: wiki.xhp#par_id9533677.help.text
+msgid ""
+"Open a Writer document, and choose <item type=\"menuitem\">Tools - Options - "
+"Internet - MediaWiki</item>."
+msgstr ""
+"Abri un documentu de Writer, y escueyi <item type=\"menuitem\">Ferramientes -"
+" Opciones - Internet - MediaWiki</item>."
+
+#: wiki.xhp#par_id368968.help.text
+msgid ""
+"In the <link href=\"@WIKIEXTENSIONID@/wikisettings.xhp\">Options</link> "
+"dialog, click Add."
+msgstr ""
+"Nel diálogu <link href=\"@WIKIEXTENSIONID@/wikisettings.xhp\">Opciones</link>"
+", calca n'Amestar."
+
+#: wiki.xhp#par_id6962187.help.text
+msgid ""
+"In the <link href=\"@WIKIEXTENSIONID@/wikiaccount.xhp\">MediaWiki</link> "
+"dialog, enter the account information for the Wiki."
+msgstr ""
+"Nel diálogu de <link href=\"@WIKIEXTENSIONID@/wikiaccount.xhp\""
+">MediaWiki</link>, pon la información de la to cuenta de Wiki."
+
+#: wiki.xhp#par_id5328836.help.text
+msgid ""
+"In the URL textbox, enter the address of a Wiki that you want to connect to."
+msgstr ""
+"Na caxa de testu de la URL, pon la direición del Wiki a la que quieras "
+"coneutate."
+
+#: wiki.xhp#par_id389416.help.text
+msgid "You can copy the URL from a web browser and paste it into the textbox."
+msgstr ""
+"Puedes copiar el URL dende un restolador d'internet y pegalu na caxina de "
+"testu."
+
+#: wiki.xhp#par_id5906552.help.text
+msgid "In the Username box, enter your user ID for your Wiki account."
+msgstr ""
+"Na caxa de nome d'usuariu, pon l'identificador del to usuariu na cuenta del "
+"Wiki."
+
+#: wiki.xhp#par_id9297158.help.text
+msgid ""
+"If the Wiki allows anonymous write access, you can leave the Username and "
+"Password boxes empty."
+msgstr ""
+"Si'l Wiki permite escritura de cuentes anonimes, puedes dexar les caxes de "
+"nome d'usuariu y contraseña baleres."
+
+#: wiki.xhp#par_id8869594.help.text
+msgid ""
+"In the Password box, enter the password for your Wiki account, then click OK."
+msgstr ""
+"Na caxella de la Contraseña, pon la contraseña pa la to cuenta en Wiki, "
+"darréu calca en Aceutar (OK)."
+
+#: wiki.xhp#par_id292062.help.text
+msgid ""
+"Optionally enable \"Save password\" to save the password between sessions. A "
+"master password is used to maintain access to all saved passwords. Choose <"
+"item type=\"menuitem\">Tools - Options - %PRODUCTNAME - Security</item> to "
+"enable the master password. \"Save password\" is unavailable when the master "
+"password is not enabled."
+msgstr ""
+"Opcionalmente, activa \"Guardar contraseña\" pa guardar la contraseña ente "
+"sesiones. S'usa una contraseña maestra pa caltener l'accesu a toles claves "
+"guardaes. Escueyi <item type=\"menuitem\">Ferramientes - Opciones - "
+"%PRODUCTNAME- Seguridá</item> p'activar la contraseña maestra. \"Guardar "
+"contraseña\" nun ta disponible cuando la contraseña maestra nun ta activada."
+
+#: wiki.xhp#hd_id7044892.help.text
+msgid "To Create a New Wiki Page"
+msgstr "Pa crear una nueva fueya de wiki"
+
+#: wiki.xhp#par_id3514206.help.text
+msgid "Open a Writer document."
+msgstr "Abri un documentu de Writer"
+
+#: wiki.xhp#par_id944853.help.text
+msgid ""
+"Write the content of the Wiki page. You can use formatting like text "
+"formats, headings, footnotes, and more. See the <link href=\""
+"@WIKIEXTENSIONID@/wikiformats.xhp\">list of supported formats</link>."
+msgstr ""
+"Escribi'l conteníu de la páxina de Wiki. Puedes usar les opciones de "
+"formatu, testeres, pies de páxina y más. Ver la <link href=\""
+"@WIKIEXTENSIONID@/wikiformats.xhp\">llista de formatos sofitaos</link>."
+
+#: wiki.xhp#par_id4566484.help.text
+msgid "Choose <item type=\"menuitem\">File - Send - To MediaWiki</item>."
+msgstr ""
+"Escueyi <item type=\"menuitem\">Documentu - Unviar - a MediaWiki</item>."
+
+#: wiki.xhp#par_id228278.help.text
+msgid ""
+"In the <link href=\"@WIKIEXTENSIONID@/wikisend.xhp\">Send to MediaWiki</link>"
+" dialog, specify the settings for your entry."
+msgstr ""
+"Nel diálogu de <link href=\"@WIKIEXTENSIONID@/wikisend.xhp\">Unviar a "
+"MediaWiki</link>, especifica la configuración pa tu entrada."
+
+#: wiki.xhp#par_id2564165.help.text
+msgid "<emph>MediaWiki server</emph>: Select the Wiki."
+msgstr "<emph>Sirvidor MediaWiki</emph>: Escueyi'l Wiki."
+
+#: wiki.xhp#par_id5566576.help.text
+msgid ""
+"<emph>Title</emph>: Type the title of your page. Type the title of an "
+"existing page to overwrite the page with your current text document. Type a "
+"new title to create a new page on the Wiki."
+msgstr ""
+"<emph>Títulu</emph>: Poner el títulu de la páxina. Escribir el títulu d'una "
+"páxina existente pa sobrescribir la páxina col documentu actual. Entrar un "
+"nuevu títulu pa crear una páxina nueva nel Wiki."
+
+#: wiki.xhp#par_id9688711.help.text
+msgid "<emph>Summary</emph>: Enter an optional short summary of your page."
+msgstr "<emph>Resume</emph>: Pon un resume opcional de la to páxina."
+
+#: wiki.xhp#par_id4123661.help.text
+msgid ""
+"<emph>This is a minor edit</emph>: Check this box to mark the uploaded page "
+"as a minor edit of the already existing page with the same title."
+msgstr ""
+"<emph>Esta ye una edición menor</emph>: Marca esta caxella pa indicar que la "
+"páxina subida como una edición menor d'una páxina esistente del mesmu títulu."
+
+#: wiki.xhp#par_id452284.help.text
+msgid ""
+"<emph>Show in web browser</emph>: Check this box to open your system web "
+"browser and show the uploaded Wiki page."
+msgstr ""
+"<emph>Amuesa nel restolador d'internet</emph>: Revisa esta caxella p'abrir "
+"el restolador preseleicionada del sistema y amosar la páxina Wiki cargada."
+
+#: wiki.xhp#par_id8346812.help.text
+msgid "Click Send."
+msgstr "Calca n'Unviar"
+
 #: wikiformats.xhp#tit.help.text
-#: wikiformats.xhp%23tit.help.text
 msgctxt "wikiformats.xhp#tit.help.text"
 msgid "MediaWiki Formats"
 msgstr "Formatos de MediaWiki"
 
 #: wikiformats.xhp#hd_id3743095.help.text
-#: wikiformats.xhp%23hd_id3743095.help.text
 msgctxt "wikiformats.xhp#hd_id3743095.help.text"
 msgid "MediaWiki Formats"
 msgstr "Formatos de MediaWiki"
 
 #: wikiformats.xhp#par_id8654133.help.text
-#: wikiformats.xhp%23par_id8654133.help.text
 msgid ""
 "The following list gives an overview of the text formats that the "
 "@WIKIEXTENSIONPRODUCTNAME@ can upload to the Wiki server."
@@ -43,14 +357,15 @@ msgid ""
 "different. Only a subset of all features can be transformed from one format "
 "to the other."
 msgstr ""
+"El formatu OpenDocument usáu por Writer y el formatu WikiMedia son "
+"estremaos. Solamente un subconxuntu de toles carauterístiques pueden "
+"tresformase d'un formatu al otru."
 
 #: wikiformats.xhp#hd_id7178868.help.text
-#: wikiformats.xhp%23hd_id7178868.help.text
 msgid "Headings"
 msgstr "Testeres"
 
 #: wikiformats.xhp#par_id508133.help.text
-#: wikiformats.xhp%23par_id508133.help.text
 msgid ""
 "Apply a heading paragraph style to the headings in your Writer document. The "
 "Wiki will show the heading styles of the same outline level, formatted as "
@@ -61,12 +376,10 @@ msgstr ""
 "nivel, nel formatu como ta definíu pol Wiki."
 
 #: wikiformats.xhp#hd_id7217627.help.text
-#: wikiformats.xhp%23hd_id7217627.help.text
 msgid "Hyperlinks"
 msgstr "Hipervínculos"
 
 #: wikiformats.xhp#par_id3735465.help.text
-#: wikiformats.xhp%23par_id3735465.help.text
 msgid ""
 "Native OpenDocument hyperlinks are transformed into \"external\" Wiki links. "
 "Therefore, the built-in linking facility of OpenDocument should only be used "
@@ -81,12 +394,10 @@ msgstr ""
 "del Wiki, usa Wiki links."
 
 #: wikiformats.xhp#hd_id941190.help.text
-#: wikiformats.xhp%23hd_id941190.help.text
 msgid "Lists"
 msgstr "Llistes"
 
 #: wikiformats.xhp#par_id8942838.help.text
-#: wikiformats.xhp%23par_id8942838.help.text
 msgid ""
 "Lists can reliably be exported when the whole list uses a consistent list "
 "style. Use the Numbering or Bullets icon to generate a list in Writer. If "
@@ -99,17 +410,14 @@ msgstr ""
 "Formatu > Numberación y viñetes pa definir y aplicar l'estilu respeutivu."
 
 #: wikiformats.xhp#hd_id7026886.help.text
-#: wikiformats.xhp%23hd_id7026886.help.text
 msgid "Paragraphs"
 msgstr "Párrafos"
 
 #: wikiformats.xhp#hd_id4436475.help.text
-#: wikiformats.xhp%23hd_id4436475.help.text
 msgid "Alignment"
 msgstr "Alliniamientu"
 
 #: wikiformats.xhp#par_id376598.help.text
-#: wikiformats.xhp%23par_id376598.help.text
 msgid ""
 "Explicit text alignment should not be used in Wiki articles. Nevertheless, "
 "text alignment is supported for left, centered, and right alignment of text."
@@ -119,12 +427,10 @@ msgstr ""
 "a la esquierda, centrada y a la drecha."
 
 #: wikiformats.xhp#hd_id7486190.help.text
-#: wikiformats.xhp%23hd_id7486190.help.text
 msgid "Pre-formatted text"
 msgstr "Testu predetermináu"
 
 #: wikiformats.xhp#par_id1459395.help.text
-#: wikiformats.xhp%23par_id1459395.help.text
 msgid ""
 "A paragraph style with a fixed-width font is transformed as pre-formatted "
 "text. Pre-formatted text is shown on the Wiki with a border around the text."
@@ -134,12 +440,10 @@ msgstr ""
 "rodiu del testu."
 
 #: wikiformats.xhp#hd_id4834131.help.text
-#: wikiformats.xhp%23hd_id4834131.help.text
 msgid "Character styles"
 msgstr "Estilos de caráuteres"
 
 #: wikiformats.xhp#par_id6397595.help.text
-#: wikiformats.xhp%23par_id6397595.help.text
 msgid ""
 "Character styles modify the appearance of parts of a paragraph. The "
 "transformation supports bold, italics, bold/italics, subscript and "
@@ -152,12 +456,10 @@ msgstr ""
 "de máquina d'escribir de Wiki."
 
 #: wikiformats.xhp#hd_id5152745.help.text
-#: wikiformats.xhp%23hd_id5152745.help.text
 msgid "Footnotes"
 msgstr "Notes de pies"
 
 #: wikiformats.xhp#par_id5238196.help.text
-#: wikiformats.xhp%23par_id5238196.help.text
 msgid ""
 "Note: The transformation uses the new style of footnotes with <ref> and "
 "<references> tags that requires the Cite.php extension to be installed into "
@@ -171,7 +473,6 @@ msgstr ""
 "estensión."
 
 #: wikiformats.xhp#hd_id9405499.help.text
-#: wikiformats.xhp%23hd_id9405499.help.text
 msgid "Images"
 msgstr "Imáxenes"
 
@@ -182,14 +483,17 @@ msgid ""
 "domain (e.g. WikiMedia Commons), then the transformation produces a valid "
 "image tag that includes the image. Image captions are also supported."
 msgstr ""
+"Imáxenes nun pueden esportase pa producir un solo ficheru del Wiki con una "
+"tresformación. Por embargu, si la imaxe ta disponible nel sirvidor del Wiki  "
+"(por exemplu, WikiMedia Commons), entós la tresformación produz una etiqueta "
+"d'imaxe valida qu'inclúi la imaxe. Los títulos de les imáxenes tamién se "
+"sofiten."
 
 #: wikiformats.xhp#hd_id2162236.help.text
-#: wikiformats.xhp%23hd_id2162236.help.text
 msgid "Tables"
 msgstr "Tables"
 
 #: wikiformats.xhp#par_id3037202.help.text
-#: wikiformats.xhp%23par_id3037202.help.text
 msgid ""
 "Simple tables are supported well. Table headers are translated into "
 "corresponding Wiki style table headers. However, custom formatting of table "
@@ -200,7 +504,6 @@ msgstr ""
 "personalizaos de berbesos, anchor de columnes y colores del fondu ignórense."
 
 #: wikiformats.xhp#hd_id2954496.help.text
-#: wikiformats.xhp%23hd_id2954496.help.text
 msgid "Joined Cells"
 msgstr "Caxelles xuníes"
 
@@ -210,9 +513,12 @@ msgid ""
 "cells that span rows as tables with nested tables. In contrast, the wiki "
 "model of table is to declare column and row spans for such joined cells."
 msgstr ""
+"OpenDocument y especialmente OpenOffice.org representen les tables con "
+"caxelles xuníes en múltiples fileres, como tables en cascada. En contraste, "
+"el modelu de tabla en wiki ye declarar múltiples columnes y/o fileres pa "
+"eses caxelles xuníes. "
 
 #: wikiformats.xhp#par_id8163090.help.text
-#: wikiformats.xhp%23par_id8163090.help.text
 msgid ""
 "If only columns of the same row are joined, the result of the transformation "
 "resembles the source document very well."
@@ -221,7 +527,6 @@ msgstr ""
 "tresformación pareceráse muncho al documentu orixinal."
 
 #: wikiformats.xhp#hd_id425122.help.text
-#: wikiformats.xhp%23hd_id425122.help.text
 msgid "Borders"
 msgstr "Berbesos"
 
@@ -231,14 +536,15 @@ msgid ""
 "always exported as <emph>\"prettytable\"</emph>, which renders in the Wiki "
 "engine with simple borders and bold header."
 msgstr ""
+"Ensin importar los estilos de tables personalizaes pa berbesos y fondos, una "
+"tabla siempres s'esporta como \"<emph>prettytable</emph>\", y amuésase nel "
+"Wiki con berbesos cenciellos y testeres en negrina."
 
 #: wikiformats.xhp#hd_id6255073.help.text
-#: wikiformats.xhp%23hd_id6255073.help.text
 msgid "Charset and special characters"
 msgstr "Xuegos de caráuteres y caráuteres especiales"
 
 #: wikiformats.xhp#par_id8216193.help.text
-#: wikiformats.xhp%23par_id8216193.help.text
 msgid ""
 "The charset of the transformation result is fixed to UTF-8. Depending on "
 "your system, this might not be the default charset. This might cause \""
@@ -258,378 +564,17 @@ msgstr ""
 "Agora, puedes cortar y apegar les conversiones resultantes nel programa de "
 "la to escoyeta."
 
-#: wiki.xhp#tit.help.text
-#: wiki.xhp%23tit.help.text
-msgctxt "wiki.xhp#tit.help.text"
-msgid "@WIKIEXTENSIONPRODUCTNAME@"
-msgstr "@WIKIEXTENSIONPRODUCTNAME@"
-
-#: wiki.xhp#bm_id3154408.help.text
-#: wiki.xhp%23bm_id3154408.help.text
-msgid ""
-"<bookmark_value>Wiki;@WIKIEXTENSIONPRODUCTNAME@</bookmark_value><bookmark_val"
-"ue>@WIKIEXTENSIONPRODUCTNAME@</bookmark_value><bookmark_value>extensions;Medi"
-"aWiki</bookmark_value>"
-msgstr ""
-"<bookmark_value>Wiki;@WIKIEXTENSIONPRODUCTNAME@</bookmark_value><bookmark_val"
-"ue>@WIKIEXTENSIONPRODUCTNAME@</bookmark_value><bookmark_value>estensiones;Med"
-"iaWiki</bookmark_value>"
-
-#: wiki.xhp#hd_id5993530.help.text
-#: wiki.xhp%23hd_id5993530.help.text
-msgctxt "wiki.xhp#hd_id5993530.help.text"
-msgid "@WIKIEXTENSIONPRODUCTNAME@"
-msgstr "@WIKIEXTENSIONPRODUCTNAME@"
-
-#: wiki.xhp#par_id9647511.help.text
-#: wiki.xhp%23par_id9647511.help.text
-msgid ""
-"<ahelp hid=\".\">By using the @WIKIEXTENSIONPRODUCTNAME@ you can upload your "
-"current Writer text document to a MediaWiki server. After uploading, all "
-"Wiki users can read your document on the Wiki.</ahelp>"
-msgstr ""
-"<ahelp hid=\".\">Col usu de @WIKIEXTENSIONPRODUCTNAME@ puedes xubir el to "
-"documentu de testu corriente de Writer a un sirvidor de MediaWiki. Dempués "
-"de xubilu, tolos usuarios del Wiki pueden lleer el documentu nel "
-"Wiki.</ahelp>"
-
-#: wiki.xhp#par_id6468703.help.text
-#: wiki.xhp%23par_id6468703.help.text
-msgid ""
-"<ahelp hid=\".\">Choose <item type=\"menuitem\">File - Send - To "
-"MediaWiki</item> to upload the current Writer document to a MediaWiki "
-"server.</ahelp>"
-msgstr ""
-"<ahelp hid=\".\">Escueyi <item type=\"menuitem\">Documentu - Unviar - a "
-"Mediawiki</item> pa xubir el documentu actual de Writer al sirvidor de "
-"MediaWiki.</ahelp>"
-
-#: wiki.xhp#hd_id4554582.help.text
-#: wiki.xhp%23hd_id4554582.help.text
-msgid "System Requirements"
-msgstr "Requerimientos del sistema"
-
-#: wiki.xhp#par_id2597430.help.text
-#: wiki.xhp%23par_id2597430.help.text
-msgid "StarOffice/StarSuite 9"
-msgstr "StarOffice/StarSuite 9"
-
-#: wiki.xhp#par_id8430738.help.text
-#: wiki.xhp%23par_id8430738.help.text
-msgid "OpenOffice.org 3.0"
-msgstr "OpenOffice.org 3.0"
-
-#: wiki.xhp#par_id9340495.help.text
-#: wiki.xhp%23par_id9340495.help.text
-msgid "Java Runtime Environment 1.4"
-msgstr "Java Runtime Environment 1.4"
-
-#: wiki.xhp#par_id7387615.help.text
-msgid ""
-"A Wiki account on a supported <link href=\"https://www.mediawiki.org/wiki/"
-"MediaWiki\">MediaWiki</link> server"
-msgstr ""
-
-#: wiki.xhp#hd_id8047120.help.text
-#: wiki.xhp%23hd_id8047120.help.text
-msgid "Installing @WIKIEXTENSIONPRODUCTNAME@"
-msgstr "Instalando @WIKIEXTENSIONPRODUCTNAME@"
-
-#: wiki.xhp#par_id4277169.help.text
-#: wiki.xhp%23par_id4277169.help.text
-msgid ""
-"Before you install the @WIKIEXTENSIONPRODUCTNAME@, ensure that %PRODUCTNAME "
-"uses a Java Runtime Environment (JRE). To check the status of the JRE, "
-"choose <item type=\"menuitem\">Tools - Options - %PRODUCTNAME - Java</item>. "
-"Ensure that \"Use a Java runtime environment\" is marked and that a Java "
-"runtime folder is selected in the big listbox. If no JRE was activated, then "
-"activate a JRE 1.4 or later and restart %PRODUCTNAME."
-msgstr ""
-"Enantes d'instalar el @WIKIEXTENSIONPRODUCTNAME@, asegúrate que %PRODUCTNAME "
-"usa Java Runtime Environment (JRE). Pa verificar l'estáu del JRE, escueyi <"
-"item type=\"menuitem\">Ferramientes - Opciones - %PRODUCTNAME - Java</item>. "
-"Asegúrate de que \"Usar un entornu de Java\" ta marcáu y qu'un direutoriu "
-"del executable Java ta seleicionáu nel cuadru de llista grande. Si dengún "
-"JRE taba activáu, entós activa el JRE 1.4 o más recien y reanicia "
-"%PRODUCTNAME."
-
-#: wiki.xhp#hd_id567339.help.text
-#: wiki.xhp%23hd_id567339.help.text
-msgid "To Install the @WIKIEXTENSIONPRODUCTNAME@"
-msgstr "Pa instalar la estensión @WIKIEXTENSIONPRODUCTNAME@"
-
-#: wiki.xhp#par_id1732230.help.text
-#: wiki.xhp%23par_id1732230.help.text
-msgctxt "wiki.xhp#par_id1732230.help.text"
-msgid ""
-"In a Writer window, choose <item type=\"menuitem\">Tools - Extension "
-"Manager</item>."
-msgstr ""
-"Nuna ventana de Writer, escueyi, <item type=\"menuitem\">Ferramientes - "
-"Xestor d'Estensiones</item>."
-
-#: wiki.xhp#par_id4338511.help.text
-#: wiki.xhp%23par_id4338511.help.text
-msgid "In the Extension Manager dialog, click Add."
-msgstr "Calca Amestar, nel diálogu del Alministrador d'estensiones."
-
-#: wiki.xhp#par_id5882442.help.text
-#: wiki.xhp%23par_id5882442.help.text
-msgid ""
-"Locate the @WIKIEXTENSIONFILENAME@.oxt file, click Open, and then click "
-"Close. "
-msgstr ""
-"Allugar el ficheru @WIKIEXTENSIONFILENAME@.oxt, calca n'Abrir, y darréu "
-"calca en Zarrar. "
-
-#: wiki.xhp#par_id4008911.help.text
-#: wiki.xhp%23par_id4008911.help.text
-msgid "Close %PRODUCTNAME, and close also the Quickstarter if enabled."
-msgstr ""
-"Zarrar %PRODUCTNAME, y tamién zarrar el Llanzador rápidu si ta activáu ."
-
-#: wiki.xhp#par_id265511.help.text
-#: wiki.xhp%23par_id265511.help.text
-msgid ""
-"Restart the software, open a text document, then choose <item type=\""
-"menuitem\">Tools - Options - Internet - MediaWiki</item> to enter your Wiki "
-"settings. See \"To Connect To a Wiki\" below."
-msgstr ""
-"Rearranca'l software, abri un documento de testu, entós escueyi <item type=\""
-"menuitem\">Ferramientes - Opciones - Internet - MediaWiki</item> pa "
-"introducir la configuración del Wiki. Ver abaxo, \"Coneutar al Wiki\"."
-
-#: wiki.xhp#hd_id3569444.help.text
-#: wiki.xhp%23hd_id3569444.help.text
-msgid "To Remove the @WIKIEXTENSIONPRODUCTNAME@"
-msgstr "Pa desaniciar la estensión @WIKIEXTENSIONPRODUCTNAME@"
-
-#: wiki.xhp#par_id2655110.help.text
-#: wiki.xhp%23par_id2655110.help.text
-msgctxt "wiki.xhp#par_id2655110.help.text"
-msgid ""
-"In a Writer window, choose <item type=\"menuitem\">Tools - Extension "
-"Manager</item>."
-msgstr ""
-"Nuna ventana de Writer, escueyi <item type=\"menuitem\">Ferramientes - "
-"Alministrador d'estensiones</item>."
-
-#: wiki.xhp#par_id9504379.help.text
-#: wiki.xhp%23par_id9504379.help.text
-msgid "Click the plus sign (+) in front of My Extensions."
-msgstr "Calca nel simbolu de más (+) delantre de Les Mios Estensiones."
-
-#: wiki.xhp#par_id8431348.help.text
-#: wiki.xhp%23par_id8431348.help.text
-msgid "Select the extension, click Remove, and then click Close."
-msgstr "Esbillar la estensión, calca en Desaniciar, y darréu calca en Zarrar."
-
-#: wiki.xhp#hd_id5316019.help.text
-#: wiki.xhp%23hd_id5316019.help.text
-msgid "To Connect to a Wiki"
-msgstr "Pa coneutar al Wiki"
-
-#: wiki.xhp#par_id2381969.help.text
-#: wiki.xhp%23par_id2381969.help.text
-msgid ""
-"Note: You can store your user name and password for all respective dialogs "
-"inside %PRODUCTNAME. The password will be stored in a secure way, where "
-"access is maintained by a master password. To enable the master password, "
-"choose <item type=\"menuitem\">Tools - Options - %PRODUCTNAME - "
-"Security</item>."
-msgstr ""
-"Nota: Pues guardar el to nome d'usuariu y contraseña pa los respeutivos "
-"diálogos dientro de %PRODUCTNAME. La contraseña almacenaráse d'una manera "
-"segura, donde l'accesu caltendráse con una contraseña maestra. P'activar la "
-"contraseña maestra, escueyi <item type=\"menuitem\">Ferramientes - Opciones -"
-" %PRODUCTNAME - Seguridá</item>."
-
-#: wiki.xhp#par_id3751640.help.text
-#: wiki.xhp%23par_id3751640.help.text
-msgid ""
-"Note: If you connect to the web using a proxy server, enter the proxy "
-"information to <item type=\"menuitem\">Tools - Options - Internet - "
-"Proxy</item>, and restart the software."
-msgstr ""
-"Nota: Si te conectes a la páxina web usando un sirvidor proxy, ingresa la "
-"información del proxy a <item type=\"menuitem\">Ferramientes - Opciones - "
-"Internet - Proxy</item>, y reanicia'l software."
-
-#: wiki.xhp#par_id9533677.help.text
-#: wiki.xhp%23par_id9533677.help.text
-msgid ""
-"Open a Writer document, and choose <item type=\"menuitem\">Tools - Options - "
-"Internet - MediaWiki</item>."
-msgstr ""
-"Abri un documentu de Writer, y escueyi <item type=\"menuitem\">Ferramientes -"
-" Opciones - Internet - MediaWiki</item>."
-
-#: wiki.xhp#par_id368968.help.text
-#: wiki.xhp%23par_id368968.help.text
-msgid ""
-"In the <link href=\"@WIKIEXTENSIONID@/wikisettings.xhp\">Options</link> "
-"dialog, click Add."
-msgstr ""
-"Nel diálogu <link href=\"@WIKIEXTENSIONID@/wikisettings.xhp\">Opciones</link>"
-", calca n'Amestar."
-
-#: wiki.xhp#par_id6962187.help.text
-#: wiki.xhp%23par_id6962187.help.text
-msgid ""
-"In the <link href=\"@WIKIEXTENSIONID@/wikiaccount.xhp\">MediaWiki</link> "
-"dialog, enter the account information for the Wiki."
-msgstr ""
-"Nel diálogu de <link href=\"@WIKIEXTENSIONID@/wikiaccount.xhp\""
-">MediaWiki</link>, pon la información de la to cuenta de Wiki."
-
-#: wiki.xhp#par_id5328836.help.text
-#: wiki.xhp%23par_id5328836.help.text
-msgid ""
-"In the URL textbox, enter the address of a Wiki that you want to connect to."
-msgstr ""
-"Na caxa de testu de la URL, pon la direición del Wiki a la que quieras "
-"coneutate."
-
-#: wiki.xhp#par_id389416.help.text
-#: wiki.xhp%23par_id389416.help.text
-msgid "You can copy the URL from a web browser and paste it into the textbox."
-msgstr ""
-"Puedes copiar el URL dende un restolador d'internet y pegalu na caxina de "
-"testu."
-
-#: wiki.xhp#par_id5906552.help.text
-#: wiki.xhp%23par_id5906552.help.text
-msgid "In the Username box, enter your user ID for your Wiki account."
-msgstr ""
-"Na caxa de nome d'usuariu, pon l'identificador del to usuariu na cuenta del "
-"Wiki."
-
-#: wiki.xhp#par_id9297158.help.text
-#: wiki.xhp%23par_id9297158.help.text
-msgid ""
-"If the Wiki allows anonymous write access, you can leave the Username and "
-"Password boxes empty."
-msgstr ""
-"Si'l Wiki permite escritura de cuentes anonimes, puedes dexar les caxes de "
-"nome d'usuariu y contraseña baleres."
-
-#: wiki.xhp#par_id8869594.help.text
-#: wiki.xhp%23par_id8869594.help.text
-msgid ""
-"In the Password box, enter the password for your Wiki account, then click OK."
-msgstr ""
-"Na caxella de la Contraseña, pon la contraseña pa la to cuenta en Wiki, "
-"darréu calca en Aceutar (OK)."
-
-#: wiki.xhp#par_id292062.help.text
-#: wiki.xhp%23par_id292062.help.text
-msgid ""
-"Optionally enable \"Save password\" to save the password between sessions. A "
-"master password is used to maintain access to all saved passwords. Choose <"
-"item type=\"menuitem\">Tools - Options - %PRODUCTNAME - Security</item> to "
-"enable the master password. \"Save password\" is unavailable when the master "
-"password is not enabled."
-msgstr ""
-"Opcionalmente, activa \"Guardar contraseña\" pa guardar la contraseña ente "
-"sesiones. S'usa una contraseña maestra pa caltener l'accesu a toles claves "
-"guardaes. Escueyi <item type=\"menuitem\">Ferramientes - Opciones - "
-"%PRODUCTNAME- Seguridá</item> p'activar la contraseña maestra. \"Guardar "
-"contraseña\" nun ta disponible cuando la contraseña maestra nun ta activada."
-
-#: wiki.xhp#hd_id7044892.help.text
-#: wiki.xhp%23hd_id7044892.help.text
-msgid "To Create a New Wiki Page"
-msgstr "Pa crear una nueva fueya de wiki"
-
-#: wiki.xhp#par_id3514206.help.text
-#: wiki.xhp%23par_id3514206.help.text
-msgid "Open a Writer document."
-msgstr "Abri un documentu de Writer"
-
-#: wiki.xhp#par_id944853.help.text
-#: wiki.xhp%23par_id944853.help.text
-msgid ""
-"Write the content of the Wiki page. You can use formatting like text "
-"formats, headings, footnotes, and more. See the <link href=\""
-"@WIKIEXTENSIONID@/wikiformats.xhp\">list of supported formats</link>."
-msgstr ""
-"Escribi'l conteníu de la páxina de Wiki. Puedes usar les opciones de "
-"formatu, testeres, pies de páxina y más. Ver la <link href=\""
-"@WIKIEXTENSIONID@/wikiformats.xhp\">llista de formatos sofitaos</link>."
-
-#: wiki.xhp#par_id4566484.help.text
-#: wiki.xhp%23par_id4566484.help.text
-msgid "Choose <item type=\"menuitem\">File - Send - To MediaWiki</item>."
-msgstr ""
-"Escueyi <item type=\"menuitem\">Documentu - Unviar - a MediaWiki</item>."
-
-#: wiki.xhp#par_id228278.help.text
-#: wiki.xhp%23par_id228278.help.text
-msgid ""
-"In the <link href=\"@WIKIEXTENSIONID@/wikisend.xhp\">Send to MediaWiki</link>"
-" dialog, specify the settings for your entry."
-msgstr ""
-"Nel diálogu de <link href=\"@WIKIEXTENSIONID@/wikisend.xhp\">Unviar a "
-"MediaWiki</link>, especifica la configuración pa tu entrada."
-
-#: wiki.xhp#par_id2564165.help.text
-#: wiki.xhp%23par_id2564165.help.text
-msgid "<emph>MediaWiki server</emph>: Select the Wiki."
-msgstr "<emph>Sirvidor MediaWiki</emph>: Escueyi'l Wiki."
-
-#: wiki.xhp#par_id5566576.help.text
-#: wiki.xhp%23par_id5566576.help.text
-msgid ""
-"<emph>Title</emph>: Type the title of your page. Type the title of an "
-"existing page to overwrite the page with your current text document. Type a "
-"new title to create a new page on the Wiki."
-msgstr ""
-"<emph>Títulu</emph>: Poner el títulu de la páxina. Escribir el títulu d'una "
-"páxina existente pa sobrescribir la páxina col documentu actual. Entrar un "
-"nuevu títulu pa crear una páxina nueva nel Wiki."
-
-#: wiki.xhp#par_id9688711.help.text
-#: wiki.xhp%23par_id9688711.help.text
-msgid "<emph>Summary</emph>: Enter an optional short summary of your page."
-msgstr "<emph>Resume</emph>: Pon un resume opcional de la to páxina."
-
-#: wiki.xhp#par_id4123661.help.text
-#: wiki.xhp%23par_id4123661.help.text
-msgid ""
-"<emph>This is a minor edit</emph>: Check this box to mark the uploaded page "
-"as a minor edit of the already existing page with the same title."
-msgstr ""
-"<emph>Esta ye una edición menor</emph>: Marca esta caxella pa indicar que la "
-"páxina subida como una edición menor d'una páxina esistente del mesmu títulu."
-
-#: wiki.xhp#par_id452284.help.text
-#: wiki.xhp%23par_id452284.help.text
-msgid ""
-"<emph>Show in web browser</emph>: Check this box to open your system web "
-"browser and show the uploaded Wiki page."
-msgstr ""
-"<emph>Amuesa nel restolador d'internet</emph>: Revisa esta caxella p'abrir "
-"el restolador preseleicionada del sistema y amosar la páxina Wiki cargada."
-
-#: wiki.xhp#par_id8346812.help.text
-#: wiki.xhp%23par_id8346812.help.text
-msgid "Click Send."
-msgstr "Calca n'Unviar"
-
 #: wikiaccount.xhp#tit.help.text
-#: wikiaccount.xhp%23tit.help.text
 msgctxt "wikiaccount.xhp#tit.help.text"
 msgid "MediaWiki"
 msgstr "MediaWiki"
 
 #: wikiaccount.xhp#hd_id960722.help.text
-#: wikiaccount.xhp%23hd_id960722.help.text
 msgctxt "wikiaccount.xhp#hd_id960722.help.text"
 msgid "MediaWiki"
 msgstr "MediaWiki"
 
 #: wikiaccount.xhp#par_id4571672.help.text
-#: wikiaccount.xhp%23par_id4571672.help.text
 msgid ""
 "Use the MediaWiki dialog to add or edit your MediaWiki account settings."
 msgstr ""
@@ -641,9 +586,10 @@ msgid ""
 "<ahelp hid=\".\" visibility=\"hidden\">Enter the URL of a MediaWiki server, "
 "starting with https://</ahelp>"
 msgstr ""
+"<ahelp hid=\".\" visibility=\"hidden\">Poner l'URL d'un sirvidor MediaWiki, "
+"entamando con http://</ahelp>"
 
 #: wikiaccount.xhp#par_id7862483.help.text
-#: wikiaccount.xhp%23par_id7862483.help.text
 msgid ""
 "<ahelp hid=\".\" visibility=\"hidden\">Enter your user name on the MediaWiki "
 "server. Leave empty for anonymous access.</ahelp>"
@@ -652,7 +598,6 @@ msgstr ""
 "MediaWiki. Dexalu baleru p'accesu anonimu.</ahelp>"
 
 #: wikiaccount.xhp#par_id1113010.help.text
-#: wikiaccount.xhp%23par_id1113010.help.text
 msgid ""
 "<ahelp hid=\".\" visibility=\"hidden\">Enter your password on the MediaWiki "
 "server. Leave empty for anonymous access.</ahelp>"
@@ -661,7 +606,6 @@ msgstr ""
 "MediaWiki. Dexala balera p'accesu anónimu.</ahelp>"
 
 #: wikiaccount.xhp#par_id656758.help.text
-#: wikiaccount.xhp%23par_id656758.help.text
 msgid ""
 "<ahelp hid=\".\" visibility=\"hidden\">Enable to store your password between "
 "sessions. The master password must be enabled, see <item type=\"menuitem\">"
@@ -676,9 +620,11 @@ msgid ""
 "Enter the Internet address of a Wiki server in a format like "
 "https://wiki.openoffice.org/wiki or copy the URL from a web browser."
 msgstr ""
+"Escribi la direición d'Internet d'un sirvidor Wiki nun formatu como "
+"http://wiki.services.openoffice.org/wiki o copia la URL dende un restolador "
+"d'Internet."
 
 #: wikiaccount.xhp#par_id628070.help.text
-#: wikiaccount.xhp%23par_id628070.help.text
 msgid ""
 "If the Wiki allows anonymous access, you can leave the account text boxes "
 "empty. Else enter your user name and password."
@@ -687,7 +633,6 @@ msgstr ""
 "de la cuenta. Si non, pon el to nome d'usuariu y la to contraseña."
 
 #: wikiaccount.xhp#par_id9046601.help.text
-#: wikiaccount.xhp%23par_id9046601.help.text
 msgid ""
 "If you have enabled the master password feature on the Security tab page of "
 "the Tools - Options - %PRODUCTNAME dialog, then the software can store your "
@@ -701,19 +646,16 @@ msgstr ""
 "contraseña."
 
 #: wikisend.xhp#tit.help.text
-#: wikisend.xhp%23tit.help.text
 msgctxt "wikisend.xhp#tit.help.text"
 msgid "Send to MediaWiki"
 msgstr "Unviar a MediaWiki"
 
 #: wikisend.xhp#hd_id108340.help.text
-#: wikisend.xhp%23hd_id108340.help.text
 msgctxt "wikisend.xhp#hd_id108340.help.text"
 msgid "Send to MediaWiki"
 msgstr "Unviar a MediaWiki"
 
 #: wikisend.xhp#par_id1743827.help.text
-#: wikisend.xhp%23par_id1743827.help.text
 msgid ""
 "In the Send to MediaWiki dialog, specify the settings for your current Wiki "
 "upload."
@@ -722,7 +664,6 @@ msgstr ""
 "tos ficheros actuales al Wiki."
 
 #: wikisend.xhp#par_id664082.help.text
-#: wikisend.xhp%23par_id664082.help.text
 msgid ""
 "<ahelp hid=\".\">Select the MediaWiki server where you want to publish your "
 "document. Click Add to add a new server to the list.</ahelp>"
@@ -731,7 +672,6 @@ msgstr ""
 "documentu. Calca n'Amestar p'amestar un nuevu sirvidor a la llista.</ahelp>"
 
 #: wikisend.xhp#par_id2794885.help.text
-#: wikisend.xhp%23par_id2794885.help.text
 msgid ""
 "<ahelp hid=\".\">Enter the title of your Wiki entry. This is the top heading "
 "of your Wiki entry. For a new entry, the title must be unique on this Wiki. "
@@ -744,18 +684,16 @@ msgstr ""
 "entraes del Wiki existentes.</ahelp>"
 
 #: wikisend.xhp#par_id2486342.help.text
-#: wikisend.xhp%23par_id2486342.help.text
 msgid ""
 "<ahelp hid=\".\">Enter an optional short summary or comment.</ahelp> See <"
-"link href=\"http://meta.wikimedia.org/wiki/Help:Edit_summary\""
-">http://meta.wikimedia.org/wiki/Help:Edit_summary</link>."
+"link href=\"https://meta.wikimedia.org/wiki/Help:Edit_summary\""
+">https://meta.wikimedia.org/wiki/Help:Edit_summary</link>."
 msgstr ""
 "<ahelp hid=\".\">Opcionalmente, poner un resume o comentariu.</ahelp> Ver <"
 "link href=\"http://meta.wikimedia.org/wiki/Help:Edit_summary\""
 ">http://meta.wikimedia.org/wiki/Help:Edit_summary</link>."
 
 #: wikisend.xhp#par_id823999.help.text
-#: wikisend.xhp%23par_id823999.help.text
 msgid ""
 "<emph>This is a minor edit</emph>: <ahelp hid=\".\">Check this box to mark "
 "the uploaded page as a minor edit of the already existing page with the same "
@@ -766,7 +704,6 @@ msgstr ""
 "existe col mesmu títulu.</ahelp>"
 
 #: wikisend.xhp#par_id6592913.help.text
-#: wikisend.xhp%23par_id6592913.help.text
 msgid ""
 "<emph>Show in web browser</emph>: <ahelp hid=\".\">Check this box to open "
 "your system web browser and show the uploaded Wiki page.</ahelp>"
@@ -775,19 +712,16 @@ msgstr ""
 "p'abrir el restolador del sistema y amosar la páxina Wiki.</ahelp>"
 
 #: wikisettings.xhp#tit.help.text
-#: wikisettings.xhp%23tit.help.text
 msgctxt "wikisettings.xhp#tit.help.text"
 msgid "MediaWiki Options"
 msgstr "Opciones de MediaWiki"
 
 #: wikisettings.xhp#hd_id6425672.help.text
-#: wikisettings.xhp%23hd_id6425672.help.text
 msgctxt "wikisettings.xhp#hd_id6425672.help.text"
 msgid "MediaWiki Options"
 msgstr "Opciones MediaWiki"
 
 #: wikisettings.xhp#par_id1188390.help.text
-#: wikisettings.xhp%23par_id1188390.help.text
 msgid ""
 "You can add, edit and remove MediaWiki servers. Open the dialog by <item "
 "type=\"menuitem\">Tools - Options - Internet - MediaWiki</item>. "
@@ -802,7 +736,6 @@ msgstr ""
 "calca nel botón d'Opciones."
 
 #: wikisettings.xhp#par_id300607.help.text
-#: wikisettings.xhp%23par_id300607.help.text
 msgid ""
 "<ahelp hid=\".\">Click Add to add a new Wiki server.<br/>Select an entry and "
 "click Edit to edit the account settings.<br/>Select an entry and click "
@@ -814,7 +747,6 @@ msgstr ""
 "de la llista.</ahelp>"
 
 #: wikisettings.xhp#par_id9786065.help.text
-#: wikisettings.xhp%23par_id9786065.help.text
 msgid ""
 "<ahelp hid=\".\" visibility=\"hidden\">Opens the MediaWiki dialog to add a "
 "new entry to the list.</ahelp>"
@@ -823,7 +755,6 @@ msgstr ""
 "p'amestar una nueva entrada a la llista.</ahelp>"
 
 #: wikisettings.xhp#par_id3386333.help.text
-#: wikisettings.xhp%23par_id3386333.help.text
 msgid ""
 "<ahelp hid=\".\" visibility=\"hidden\">Opens the MediaWiki dialog to edit "
 "the selected entry.</ahelp>"
@@ -832,7 +763,6 @@ msgstr ""
 "editar la entrada escoyida.</ahelp>"
 
 #: wikisettings.xhp#par_id7285073.help.text
-#: wikisettings.xhp%23par_id7285073.help.text
 msgid ""
 "<ahelp hid=\".\" visibility=\"hidden\">Removes the selected entry from the "
 "list.</ahelp>"
@@ -841,7 +771,6 @@ msgstr ""
 "llista.</ahelp>"
 
 #: wikisettings.xhp#par_id1029084.help.text
-#: wikisettings.xhp%23par_id1029084.help.text
 msgid ""
 "When you click Add or Edit, the <link href=\"@WIKIEXTENSIONID@/wikiaccount."
 "xhp\">MediaWiki</link> dialog opens."
