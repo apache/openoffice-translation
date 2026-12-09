@@ -1,44 +1,48 @@
 # Apache OpenOffice Translation Repository
 
 ## Overview
-The apache/openoffice-translation repository is dedicated to managing translations for Apache OpenOffice. 
-This is part of a semi automatic process to deploy translations from the translation website into the application repository.
-The Files presented here are useable for Apache OpenOffice trunk (and 4.2.0)
+This repository holds the translations of Apache OpenOffice as PO files.
+Translators change them here, and the changes are then merged into
+`extras/l10n/source/<lang>/localize.sdf` in the
+[OpenOffice source](https://github.com/apache/openoffice).
+The files are for OpenOffice trunk and AOO50X.
 
-# Repository Structure. 
-The repository contains several key directories organized for translation workflow:
-## Main Directories:
+The PO files used to come from the Pootle server at translate.apache.org.
+They are now made from the translations in the OpenOffice source.
+
+# Repository Structure
 | Name         | Description |
 | :---         | :----  |
-| PO-Files     | Contains Portable Object files, which are standard translation file formats used in localization|
-| POT-HELP     | Houses template files for help content translation, specifically under helpcontent2/source/text|
-| POT-UI       | Stores user interface translation templates |
-| aoo40, aoo40help | Copies of the Pootle project directories for UI and help |
+| PO-Files     | The translations, one directory per language (`pt_BR`, not `pt-BR`) |
+| POT-UI       | Templates for the user interface |
+| POT-HELP     | Templates for the help, under `helpcontent2/source/text` |
+| en-US.sdf    | The English strings the templates are made from |
+| header.txt   | License header at the top of each `localize.sdf` |
 
-## Key Files:
-| Name       | Description |
-| :---       | :----  |
-| en-US.sdf  | The English (United States) source string definition file|
-| header.txt | License header that goes at the top of each generated localize.sdf |
+# Translating
+1. Fork this repository, or clone it.
+2. Open the files for your language under `PO-Files/<lang>/` in a PO editor
+   such as Poedit, Lokalize, Virtaal or OmegaT. Any text editor works too.
+3. Translate empty entries and check the ones marked fuzzy. A fuzzy entry is
+   not used until you clear its fuzzy mark. Do not change `msgctxt`, `msgid`
+   or the `#:` lines.
+4. Open a pull request. Keep it to one language.
 
-SDF files generated from the PO files (mksdf.sh) go to SDF-Files/, which is not tracked.
+Entries are checked with `gsicheck` before they go into the source. An entry
+that breaks a tag or a placeholder is left out, and the update lists it.
 
-The 2024-10-27 commit (c8b6ea9c8f) reverts some uk and pl translations to older text. The state before it is commit c1358ae8ce.
+Questions go to the [l10n mailing list](mailto:l10n@openoffice.apache.org).
+
+# Updating the files
+After the English strings change, or after translations are merged into the
+source, the templates and PO files are made again from the source with
+`update_translations.py --export-po`. The steps are in
+[openoffice-devtools/translation-scripts](https://github.com/apache/openoffice-devtools/tree/main/translation-scripts).
 
 # Project Governance
 This project operates under the Apache Software Foundation guidelines and follows the ASF Code of Conduct.
 
-The repository maintains strict community standards, with clear reporting guidelines for any conduct violations.
-
-# Purpose & Significance
-This repository serves as the central hub for:  
-    - Coordinating multilingual translations of Apache OpenOffice  
-    - Managing translation files in standardized formats (PO/POT files)  
-    - Maintaining source strings and translated content  
-    - Enabling collaboration among international translation contributors via translation hub  
-&ensp;&ensp;https://translate.apache.org/projects/aoo40/  
-      
-For more information about Apache OpenOffice itself, you can visit the official website at openoffice.apache.org.
+For more information about Apache OpenOffice itself, see openoffice.apache.org.
 
 # Licensing
-This Repo is using the Apache License, Version 2.0
+This repository uses the Apache License, Version 2.0.
