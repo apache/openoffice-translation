@@ -1232,12 +1232,12 @@ msgid ""
 "Developer's Guide</item> on <link href=\"https://api.openoffice.org\""
 ">api.openoffice.org</link> for more information."
 msgstr ""
-"Ta funkcja uruchomieniowa zwraca domyślny kontekst składnika, który ma "
+"Ta funkcja czasu wykonania zwraca domyślny kontekst składnika, który ma "
 "zostać użyty w przypadku konkretyzacji usług za pośrednictwem "
 "XmultiServiceFactory. Więcej informacji można znaleźć w rozdziale <item type="
 "\"literal\">Professional UNO</item> podręcznika programisty <item type=\""
-"literal\">Developer's Guide</item> w witrynie <link href=\""
-"https://api.openoffice.org\">api.openoffice.org</link>."
+"literal\">Developer's Guide</item> na witrynie <link href=\""
+"https://api.openoffice.org\">api.openoffice.org</link>"
 
 #: 03102450.xhp#tit.help.text
 msgid "IsError Function [Runtime]"
@@ -2845,10 +2845,8 @@ msgid ""
 "Strings that you write are enclosed by quotation marks and separated by "
 "commas. You do not need to enter these delimiters in the expression list."
 msgstr ""
-"Instrukcja <emph>Write#</emph> dopisuje do pliku dane ujęte w cudzysłów i "
-"oddzielone przecinkami. W liście nie ma potrzeby używania separatorów. "
-"Koniec pliku utworzonego za pomocą instrukcji <emph>Write#</emph> jest "
-"oznaczony symbolem końca linii."
+"Ciągi, które piszesz, są ujęte w cudzysłów i odseparowane przecinkami. Nie "
+"musisz wprowadzać tych separatorów na liście wyrażeń."
 
 #: 03020205.xhp#par_id1002838.help.text
 msgid ""
@@ -4197,9 +4195,7 @@ msgstr ""
 "dostępna wyłącznie do momentu opuszczenia procedury. Taka zmienna jest "
 "nazywana zmienną lokalną. W wielu przypadkach wymagana jest dostępność "
 "zmiennej we wszystkich procedurach, w każdym module lub we wszystkich "
-"bibliotekach lub też po opuszczeniu procedury SUB lub funkcji FUNCTION. "
-"Właściwość ta jest określona w deklaracji zmiennej przez słowa kluczowe w "
-"instrukcji <emph>Dim</emph>."
+"bibliotekach lub też po opuszczeniu procedury SUB lub funkcji FUNCTION."
 
 #: 01020300.xhp#hd_id3154186.help.text
 msgid "Declaring Variables Outside a SUB or FUNCTION"
@@ -4406,7 +4402,7 @@ msgid ""
 "library."
 msgstr ""
 "Nazwy zmiennych publicznych, procedur i funkcji obłożone są pewnymi "
-"restrykcjami. Nie wolno użyć takiej samej nazwy jak nazwa jednego z modułów "
+"restrykcjami. Nie możesz użyć takiej samej nazwy jak nazwa jednego z modułów "
 "w tej samej bibliotece."
 
 #: 01010210.xhp#hd_id3150398.help.text
@@ -5534,7 +5530,7 @@ msgstr "End Sub"
 
 #: 03090203.xhp#tit.help.text
 msgid "While...Wend Statement [Runtime]"
-msgstr "Instrukcja While...Wend Statement [Wykonanie]"
+msgstr "Instrukcja While...Wend [Wykonanie]"
 
 #: 03090203.xhp#bm_id3150400.help.text
 msgid "<bookmark_value>While;While...Wend loop</bookmark_value>"
@@ -8070,12 +8066,14 @@ msgid ""
 "editor</bookmark_value><bookmark_value>continuation;long lines in "
 "editor</bookmark_value>"
 msgstr ""
-"<bookmark_value>zapisywanie;Basic, kod</bookmark_value><bookmark_value>Basic;"
-"ładowanie i zapisywanie kodu "
-"źródłowego</bookmark_value><bookmark_value>ładowanie;Basic, "
-"kod</bookmark_value><bookmark_value>Basic, "
-"edytor</bookmark_value><bookmark_value>nawigacja; Basic, "
-"projekty</bookmark_value>"
+"<bookmark_value>zapisywanie;kod "
+"Basic</bookmark_value><bookmark_value>ładowanie;kod "
+"Basic</bookmark_value><bookmark_value>edytor "
+"Basic</bookmark_value><bookmark_value>nawigacja;w projektach "
+"Basic</bookmark_value><bookmark_value>długie linie;w edytorze "
+"Basic</bookmark_value><bookmark_value>linie tekstu;w edytorze "
+"Basic</bookmark_value><bookmark_value>kontynuacja;długie linie w "
+"edytorze</bookmark_value>"
 
 #: 01030200.xhp#hd_id3147264.help.text
 msgid ""
@@ -11375,9 +11373,7 @@ msgstr "Kliknij zakładkę <emph>Biblioteki</emph>."
 
 #: 01030400.xhp#par_id3158212.help.text
 msgid "Select the library to be deleted from the list."
-msgstr ""
-"Z listy <emph>Aplikacja/Dokument</emph> wybierz obiekt z biblioteką, która "
-"ma zostać usunięta."
+msgstr "Wybierz bibliotekę, która ma zostać usunięta z listy."
 
 #: 01030400.xhp#par_id3150361.help.text
 msgctxt "01030400.xhp#par_id3150361.help.text"
@@ -11436,7 +11432,7 @@ msgid ""
 "<emph>New</emph>."
 msgstr ""
 "Wybierz bibliotekę, do której ma zostać dodany moduł, a następnie kliknij "
-"przycisk <emph>Nowy moduł</emph> lub <emph>Nowe okno dialogowe</emph>."
+"przycisk <emph>Nowy</emph>."
 
 #: 01030400.xhp#par_id3152389.help.text
 msgid "Enter a name for the module or the dialog and click <emph>OK</emph>."
@@ -11463,8 +11459,8 @@ msgid ""
 "Click the module to be renamed twice, with a pause between the clicks. Enter "
 "the new name."
 msgstr ""
-"Z listy <emph>Makro z</emph> wybierz moduł, którego nazwa ma zostać "
-"zmieniona, a następnie kliknij przycisk <emph>Edytuj</emph>."
+"Kliknij dwukrotnie moduł, którego nazwę chcesz zmienić, robiąc przerwę "
+"między kliknięciami. Wpisz nową nazwę."
 
 #: 01030400.xhp#par_id3153801.help.text
 msgid ""
@@ -11472,8 +11468,9 @@ msgid ""
 "at the bottom of the screen, choose <emph>Rename</emph> and type in the new "
 "name."
 msgstr ""
-"W Basic IDE kliknij prawym przyciskiem myszy nazwę modułu lub okna "
-"dialogowego na zakładkach znajdujących się na dole ekranu i wpisz nową nazwę."
+"W Basic IDE, kliknij prawym przyciskiem myszy nazwę modułu lub okna "
+"dialogowego w kartach na dole ekranu, wybierz <emph>Zmień nazwę</emph> i "
+"wpisz nową nazwę."
 
 #: 01030400.xhp#par_id3155526.help.text
 msgid "Press Enter to confirm your changes."
@@ -11504,9 +11501,8 @@ msgid ""
 "Select the module or dialog to be deleted from the list. Double-click an "
 "entry to reveal sub-entries, if required."
 msgstr ""
-"Z listy <emph>Moduł/Okno dialogowe</emph> wybierz moduł, który ma zostać "
-"usunięty. W razie potrzeby kliknij dwukrotnie wpis, aby wyświetlić wpisy "
-"podrzędne."
+"Wybierz moduł lub okno dialogowe, które ma być usunięte z listy. Kliknij "
+"dwukrotnie wpis do ujawnienia pod-wpisów, jeśli to konieczne."
 
 #: 01030400.xhp#par_id3147248.help.text
 msgctxt "01030400.xhp#par_id3147248.help.text"
@@ -13031,7 +13027,9 @@ msgstr "Instrukcja Set [Wykonanie]"
 msgid ""
 "<bookmark_value>Set statement</bookmark_value><bookmark_value>Nothing "
 "object</bookmark_value>"
-msgstr "<bookmark_value>Set;instrukcja</bookmark_value>"
+msgstr ""
+"<bookmark_value>Set instrukcja</bookmark_value><bookmark_value>Nothing "
+"objekt</bookmark_value>"
 
 #: 03103700.xhp#hd_id3154422.help.text
 msgid ""
@@ -14039,7 +14037,7 @@ msgstr ""
 "$[officename] Software Development Kit (SDK). Szczegółowe informacje "
 "dotyczące $[officename] API i Software Development Kit można znaleźć na "
 "stronie internetowej pod adresem <link href=\"https://api.openoffice.org/\" "
-"name=\"https://api.openoffice.org\">https://api.openoffice.org</link>"
+"name=\"http://api.openoffice.org\">http://api.openoffice.org</link>"
 
 #: main0601.xhp#par_id3147226.help.text
 msgid ""
@@ -15147,7 +15145,7 @@ msgstr "Biały przezroczysty"
 
 #: 00000003.xhp#hd_id3152869.help.text
 msgid "<variable id=\"errorcode\">Error Codes</variable>"
-msgstr "<variable id=\"errorcode\">Kody błędów</variable>"
+msgstr "<variable id=\"errorcode\">Kody błędów </variable>"
 
 #: 00000003.xhp#par_id315509599.help.text
 msgid "<variable id=\"err1\">1 An exception occurred</variable>"
@@ -15183,7 +15181,7 @@ msgstr "<variable id=\"err8\">8 Tablica została już zwymiarowana</variable>"
 
 #: 00000003.xhp#par_id3148900.help.text
 msgid "<variable id=\"err9\">9 Index out of defined range</variable>"
-msgstr "<variable id=\"err9\">9 Indeks poza zdefiniowanym zakresem </variable>"
+msgstr "<variable id=\"err9\">9 Indeks poza zakresem</variable>"
 
 #: 00000003.xhp#par_id3153806.help.text
 msgid "<variable id=\"err10\">10 Duplicate definition</variable>"
@@ -15211,18 +15209,17 @@ msgstr "<variable id=\"err18\">18 Proces przerwany przez użytkownika</variable>
 
 #: 00000003.xhp#par_id3147504.help.text
 msgid "<variable id=\"err20\">20 Resume without error</variable>"
-msgstr "<variable id=\"err20\">20 Resume bez błędu</variable>"
+msgstr "<variable id=\"err20\">20 Kontynuacja z pominięciem błędu</variable>"
 
 #: 00000003.xhp#par_id3145319.help.text
 msgid "<variable id=\"err28\">28 Not enough stack memory</variable>"
-msgstr "<variable id=\"err28\">28 Brak miejsca na stosie</variable>"
+msgstr "<variable id=\"err28\">28 Brak pamięci na stosie</variable>"
 
 #: 00000003.xhp#par_id3146110.help.text
 msgid ""
 "<variable id=\"err35\">35 Sub-procedure or function procedure not "
 "defined</variable>"
-msgstr ""
-"<variable id=\"err35\">35 Procedura lub funkcja niezdefiniowana</variable>"
+msgstr "<variable id=\"err35\">35 Brak procedury lub funkcji</variable>"
 
 #: 00000003.xhp#par_id3147246.help.text
 msgid "<variable id=\"err48\">48 Error loading DLL file</variable>"
@@ -15249,7 +15246,7 @@ msgstr "<variable id=\"err53\">53 Plik nie został odnaleziony</variable>"
 
 #: 00000003.xhp#par_id3147298.help.text
 msgid "<variable id=\"err54\">54 Incorrect file mode</variable>"
-msgstr "<variable id=\"err54\">54 Niewłaściwy tryb pliku</variable>"
+msgstr "<variable id=\"err54\">54 Niewłaściwy tryb otwarcia pliku</variable>"
 
 #: 00000003.xhp#par_id3148747.help.text
 msgid "<variable id=\"err55\">55 File already open</variable>"
@@ -15269,12 +15266,11 @@ msgstr "<variable id=\"err59\">59 Nieprawidłowa długość rekordu</variable>"
 
 #: 00000003.xhp#par_id3147409.help.text
 msgid "<variable id=\"err61\">61 Disk or hard drive full</variable>"
-msgstr "<variable id=\"err61\">61 Dysk lub dysk twardy pełny</variable>"
+msgstr "<variable id=\"err61\">61 Nośnik jest pełny</variable>"
 
 #: 00000003.xhp#par_id3149146.help.text
 msgid "<variable id=\"err62\">62 Reading exceeds EOF</variable>"
-msgstr ""
-"<variable id=\"err62\">62 Odczyt przekracza koniec pliku (EOF)</variable>"
+msgstr "<variable id=\"err62\">62 Odczyt przekracza koniec pliku</variable>"
 
 #: 00000003.xhp#par_id3150456.help.text
 msgid "<variable id=\"err63\">63 Incorrect record number</variable>"
@@ -15325,7 +15321,7 @@ msgstr "<variable id=\"err93\">93 Niewłaściwy ciąg wzorca</variable>"
 
 #: 00000003.xhp#par_id3146942.help.text
 msgid "<variable id=\"err94\">94 Use of zero not permitted</variable>"
-msgstr "<variable id=\"err94\">94 Użycie zera nie jest dozwolone</variable>"
+msgstr "<variable id=\"err94\">94 Użycie zera nie jest dozwolone </variable>"
 
 #: 00000003.xhp#par_id31469429.help.text
 msgid "<variable id=\"err250\">250 DDE Error</variable>"
@@ -15382,7 +15378,7 @@ msgid ""
 "<variable id=\"err287\">287 user pressed ESCAPE during DDE "
 "operation</variable>"
 msgstr ""
-"<variable id=\"err287\">287 Użytkownik nacisnął ESCAPE podczas operacji "
+"<variable id=\"err287\">287 użytkownik przycisnął ESCAPE podczas operacji "
 "DDE</variable>"
 
 #: 00000003.xhp#par_id31469420.help.text
@@ -15417,12 +15413,13 @@ msgid ""
 "<variable id=\"err293\">293 DDE method invoked with no channel "
 "open</variable>"
 msgstr ""
-"<variable id=\"err293\">293 Metoda DDE wywołana bez otwartego "
+"<variable id=\"err293\">293 Metoda DDE została wywołana bez otwartego "
 "kanału</variable>"
 
 #: 00000003.xhp#par_id31469414.help.text
 msgid "<variable id=\"err294\">294 Invalid DDE link format</variable>"
-msgstr "<variable id=\"err294\">294 Nieprawidłowy format łącza DDE</variable>"
+msgstr ""
+"<variable id=\"err294\">294 Nieprawidłowy format odnośnika DDE</variable>"
 
 #: 00000003.xhp#par_id31469413.help.text
 msgid "<variable id=\"err295\">295 DDE message has been lost</variable>"
@@ -15504,26 +15501,26 @@ msgid ""
 "<variable id=\"err438\">438 This property or method is not supported by the "
 "object</variable>"
 msgstr ""
-"<variable id=\"err438\">438 Właściwość lub metoda niewspierana przez ten "
-"obiekt</variable>"
+"<variable id=\"err438\">438 Ta właściwość lub metoda nie jest obsługiwana "
+"przez ten obiekt</variable>"
 
 #: 00000003.xhp#par_id3154374.help.text
 msgid "<variable id=\"err440\">440 OLE automation error</variable>"
-msgstr "<variable id=\"err440\">440 Błąd automatyzacji OLE</variable>"
+msgstr "<variable id=\"err440\">440 Błąd automatyzacji obiektu OLE</variable>"
 
 #: 00000003.xhp#par_id3149685.help.text
 msgid ""
 "<variable id=\"err445\">445 This action is not supported by given "
 "object</variable>"
 msgstr ""
-"<variable id=\"err445\">445 Dany obiekt nie obsługuje tej akcji</variable>"
+"<variable id=\"err445\">445 Zadany obiekt nie obsługuje tej akcji </variable>"
 
 #: 00000003.xhp#par_id3150282.help.text
 msgid ""
 "<variable id=\"err446\">446 Named arguments are not supported by given "
 "object</variable>"
 msgstr ""
-"<variable id=\"err446\">446 Nazwane argumenty nie są wspierane przez dany "
+"<variable id=\"err446\">446 Nazwane argumenty nie są wspierane przez zadany "
 "obiekt</variable>"
 
 #: 00000003.xhp#par_id3150142.help.text
@@ -15531,8 +15528,8 @@ msgid ""
 "<variable id=\"err447\">447 The current locale setting is not supported by "
 "the given object</variable>"
 msgstr ""
-"<variable id=\"err447\">447 Obecne ustawienia lokalne nie są wspierane przez "
-"ten obiekt</variable>"
+"<variable id=\"err447\">447 Obecna wartość lokalizacji nie jest wspierana "
+"przez ten obiekt</variable>"
 
 #: 00000003.xhp#par_id3152771.help.text
 msgid "<variable id=\"err448\">448 Named argument not found</variable>"
@@ -15569,7 +15566,7 @@ msgstr ""
 
 #: 00000003.xhp#par_id31455951.help.text
 msgid "<variable id=\"err951\">951 Unexpected symbol:</variable>"
-msgstr "<variable id=\"err951\">951 Nieoczekiwany symbol:</variable>"
+msgstr "<variable id=\"err951\">951 Nieoczekiwany symbol: </variable>"
 
 #: 00000003.xhp#par_id31455952.help.text
 msgid "<variable id=\"err952\">952 Expected:</variable>"
@@ -15601,7 +15598,8 @@ msgid ""
 "<variable id=\"err958\">958 Sub procedure or function procedure already "
 "defined</variable>"
 msgstr ""
-"<variable id=\"err958\">958 Procedura lub funkcja już zdefiniowana</variable>"
+"<variable id=\"err958\">958 Procedura lub funkcja została już "
+"zdefiniowana</variable>"
 
 #: 00000003.xhp#par_id31455959.help.text
 msgid "<variable id=\"err959\">959 Label already defined</variable>"
@@ -15638,7 +15636,7 @@ msgstr "<variable id=\"err965\">965 Oczekiwano Exit</variable>"
 msgid ""
 "<variable id=\"err966\">966 Statement block still open: missing</variable>"
 msgstr ""
-"<variable id=\"err966\">966 Blok instrukcji nadal otwarty: brak</variable>"
+"<variable id=\"err966\">966 Blok wyrażenia nadal otwarty: brak</variable>"
 
 #: 00000003.xhp#par_id31455967.help.text
 msgid "<variable id=\"err967\">967 Parentheses do not match</variable>"
@@ -15648,14 +15646,15 @@ msgstr "<variable id=\"err967\">967 Niezgodność nawiasów</variable>"
 msgid ""
 "<variable id=\"err968\">968 Symbol already defined differently</variable>"
 msgstr ""
-"<variable id=\"err968\">968 Symbol już zdefiniowany w inny sposób</variable>"
+"<variable id=\"err968\">968 Symbol został już zdefiniowany w inny "
+"sposób</variable>"
 
 #: 00000003.xhp#par_id31455969.help.text
 msgid ""
 "<variable id=\"err969\">969 Parameters do not correspond to "
 "procedure</variable>"
 msgstr ""
-"<variable id=\"err969\">969 Parametry nie odpowiadają procedurze</variable>"
+"<variable id=\"err969\">969 Parametry nie odnoszą się do procedury</variable>"
 
 #: 00000003.xhp#par_id31455970.help.text
 msgid "<variable id=\"err970\">970 Invalid character in number</variable>"
@@ -18631,7 +18630,7 @@ msgid ""
 "Function\">LCase Function</link>"
 msgstr ""
 "Zobacz także: <link href=\"text/sbasic/shared/03120302.xhp\" name=\"LCase "
-"Function\">Funkcja Lcase</link>"
+"Function\">Funkcja LCase</link>"
 
 #: 03120310.xhp#par_id3149233.help.text
 msgid "<emph>Syntax</emph>:"
@@ -19735,8 +19734,8 @@ msgstr ""
 msgid ""
 "The On Error GoTo statement is used to react to errors that occur in a macro."
 msgstr ""
-"Wyrażenie On Error GoTo jest używane, aby określić reakcję na błędy, które "
-"wystąpią w makrze."
+"Instrukcja On Error GoTo jest używana do reagowania na błędy, które wystąpią "
+"w makrze."
 
 #: 03050500.xhp#hd_id3146985.help.text
 msgctxt "03050500.xhp#hd_id3146985.help.text"
@@ -22291,7 +22290,9 @@ msgstr "Funkcja IsNull"
 msgid ""
 "<bookmark_value>IsNull function</bookmark_value><bookmark_value>Null "
 "value</bookmark_value>"
-msgstr "<bookmark_value>IsNull;funkcja</bookmark_value>"
+msgstr ""
+"<bookmark_value>IsNull funkcja</bookmark_value><bookmark_value>Null "
+"wartość</bookmark_value>"
 
 #: 03102600.xhp#hd_id3155555.help.text
 msgid ""
@@ -29309,7 +29310,7 @@ msgid ""
 "[Runtime]\">Open Statement [Runtime]</link>"
 msgstr ""
 "<link href=\"text/sbasic/shared/03020103.xhp\" name=\"Instrukcja Open "
-"[Wykonanie]\">Instrukcja Open [Wykonanie]</link>"
+"[Runtime]\">Instrukcja Open [Runtime]</link>"
 
 #: 03020103.xhp#par_id3150769.help.text
 msgid "Opens a data channel."
@@ -30553,8 +30554,7 @@ msgid ""
 "window</bookmark_value>"
 msgstr ""
 "<bookmark_value>debugowanie programów "
-"Basic</bookmark_value><bookmark_value>Basic; "
-"debugowanie</bookmark_value><bookmark_value>zmienne; obserwacja "
+"Basic</bookmark_value><bookmark_value>zmienne; obserwacja "
 "zmiennych</bookmark_value><bookmark_value>podgląd "
 "zmiennych</bookmark_value><bookmark_value>błędy podczas uruchomienia "
 "programów Basic</bookmark_value><bookmark_value>kody błędów w "
@@ -30952,7 +30952,7 @@ msgid ""
 "https://api.openoffice.org/docs/common/ref/com/sun/star/module-ix.html\">API "
 "reference</link>."
 msgstr ""
-"Listę dostępnych usług można zobaczyć w: <link href=\""
+"Listę dostępnych usług znajdziesz na stronie <link href=\""
 "https://api.openoffice.org/docs/common/ref/com/sun/star/module-ix.html\">API "
 "reference</link>."
 
