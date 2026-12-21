@@ -1,0 +1,78 @@
+# Licensed to the Apache Software Foundation (ASF) under one
+# or more contributor license agreements.  See the NOTICE file
+# distributed with this work for additional information
+# regarding copyright ownership.  The ASF licenses this file
+# to you under the Apache License, Version 2.0 (the
+# "License"); you may not use this file except in compliance
+# with the License.  You may obtain a copy of the License at
+#
+#   http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing,
+# software distributed under the License is distributed on an
+# "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY
+# KIND, either express or implied.  See the License for the
+# specific language governing permissions and limitations
+# under the License.
+
+name: PO Validation
+
+on:
+  pull_request:
+    paths:
+      - 'PO-Files/**/*.po'
+      - '.github/workflows/po-validation.yml'
+      - 'scripts/validate_po.py'
+      - 'scripts/tests/test_validate_po.py'
+  workflow_dispatch:
+    inputs:
+      lang:
+        description: 'Language code under PO-Files/ to audit (e.g. de, fr, es)'
+        required: true
+        type: string
+
+permissions: {}
+
+concurrency:
+  group: po-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-po:
+    name: Validate PO files
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository (shallow)
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+
+      - name: Install gettext (msgfmt)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends gettext
+
+      - name: Run validator unit tests
+        run: python3 -m unittest discover -s scripts/tests -v
+
+      - name: Validate changed PO files (pull request)
+        if: github.event_name == 'pull_request'
+        run: |
+          mapfile -t CHANGED_PO < <(git diff --name-only --diff-filter=ACMR HEAD^1 HEAD -- 'PO-Files/**/*.po')
+          if [ "${#CHANGED_PO[@]}" -eq 0 ]; then
+            echo "No modified PO files in this pull request."
+            exit 0
+          fi
+          echo "Validating ${#CHANGED_PO[@]} changed PO file(s)..."
+          python3 scripts/validate_po.py --repo-root . --base-ref HEAD^1 "${CHANGED_PO[@]}"
+
+      - name: Validate language directory (manual dispatch)
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          TARGET_LANG: ${{ inputs.lang }}
+        run: |
+          python3 scripts/validate_po.py --repo-root . --lang "${TARGET_LANG}"
